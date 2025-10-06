@@ -1,0 +1,49 @@
+Todo App.
+
+1.Setup Express server.
+2 mongoDB connection.
+3.Set the Express View Engine to EJS.
+
+4.Registration Page and Registration API.
+5.Login Page and Login API.
+
+6.Session Based auth.
+7.Create Middleware to protect the APIs.
+
+8.Dashboard Page.
+
+9.Logout API.
+10.Logout from all devices API.
+
+-> Todo APIs-
+1.Create API
+2.Read API
+3.Edit API
+4.Delete API.
+
+-> Dashboard Client side-
+axios create
+axios read
+axios delete
+axios edit
+
+-> Optimization features add-
+1.Rate limiting
+2.Pagination APIs
+
+
+
+To push a updated code in github.
+Yes, the Git commands I provided above are standard for any project where you’re using Git for version control, whether it’s a frontend, backend, or full-stack project.
+
+Here’s a brief summary of the commands:
+
+1.git status: This command shows the status of your Git repository, including any changes that have not yet been committed.
+
+2.git add .: This command adds all changes in your project to the staging area in preparation for a commit. If you want to add specific files, you can use git add <filename>.
+
+3.git commit -m "Your message": This command commits your changes and adds a message describing what was changed.
+
+4.git push: This command pushes your committed changes to your remote Git repository.
+
+After you’ve pushed your changes, if you’re using a service like Render, Netlify, or Vercel that’s connected to your Git repository, it should automatically detect the changes and start a new deploy.

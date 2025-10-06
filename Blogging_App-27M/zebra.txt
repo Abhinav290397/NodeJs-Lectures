@@ -1,0 +1,21 @@
+1.register json- ( http://localhost:8000/auth/register) POST
+{
+   "email": "sham@gmail.com",
+   "name": "sham",
+   "username": "sham123",
+   "password": "sham7754"
+}
+
+2.login json- (http://localhost:8000/auth/login) POST
+{
+    "loginId": "sham123",
+    "password": "sham7754"
+}
+
+3.create a blog json-  (http://localhost:8000/blog/create-blog) POST
+{
+   "title": "8th Blog",
+   "textBody": "This is my eighth blog CH47FI Chinook...."
+}
+
+4.get all blogs -  (http://localhost:8000/blog/get-blogs) GET
